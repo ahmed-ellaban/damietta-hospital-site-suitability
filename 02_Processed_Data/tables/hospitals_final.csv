@@ -1,0 +1,19 @@
+﻿hosp_id,hospital_en,name_original,specialty,location,confidence,lon,lat
+1,Damietta Cancer Institute,معهد اورام دمياط,Oncology,Inside study area,0.89,31.80221163,31.43780913
+2,Damietta Specialized Hospital (Al-Aasr),المستشفى التخصصي بالأعصر,General / multi-specialty,Inside study area,0.863,31.800937840413074,31.43745865241101
+3,Hyperbaric (Deep-Sea) Medicine Hospital,مستشفى طب الأعماق,Hyperbaric medicine,Inside study area,0.559,31.80562176,31.42210013
+4,Al-Fayrouz Maternity Hospital,مستشفى الفيروز الفيروز للولاده,Maternity,Inside study area,0.803,31.801433486116306,31.4259687430719
+5,Dar Al-Omouma Maternity Hospital,مستشفى دار الأمومه,Maternity,Inside study area,0.764,31.800925599986783,31.426035850030203
+6,Al-Nile International Hospital,مستشفى النيل الدولى,General / multi-specialty,Inside study area,0.814,31.800820692715618,31.425558366783346
+7,Al-Safa Specialized Hospital,مستشفي الصفا التخصصي,General / multi-specialty,Inside study area,0.832,31.801601809188583,31.424511258269497
+8,Dr. El-Sherbini Hospital,مستشفي الدكتور الشربيني - للتوليد و جراحات و مناظير أمراض النساء,Obstetrics & gynaecology,Inside study area,0.933,31.808161861282063,31.41496718094034
+9,Damietta General Hospital,Damietta General Hospital,General / multi-specialty,Inside study area,0.697,31.80541277,31.41434845
+10,Al-Salam Hospital,مستشفي السلام بدمياط,General / multi-specialty,Inside study area,0.951,31.81143795,31.40903464
+11,Damietta Ophthalmology (Ramad) Hospital,مستشفي الرمد دمياط,Eye,Inside study area,0.806,31.810445416932556,31.414840501676927
+12,Al-Helal Health Insurance Hospital,مستشفى الهلال للتأمين الصحي,General / multi-specialty,Inside study area,0.91,31.811171,31.41558837
+13,Damietta Chest Hospital,مستشفى الامراض الصدرية,Chest,Inside study area,0.833,31.82049632,31.41710905
+14,Al-Masry Hospital,مستشفى المصري,General / multi-specialty,Inside study area,0.895,31.8114999,31.4338014
+15,Al-Amal Mental Health & Addiction Hospital,مستشفى الامل للصحه النفسية وعلاج الادمان بدمياط,Mental health,Outside (within 3 km),0.834,31.76800237663,31.388042207544
+16,Al-Bir Specialized Hospital,مستشفى البر التخصصي,General / multi-specialty,Outside (within 3 km),0.585,31.76273282500273,31.39632782500177
+17,Al-Sananiya Hospital,مستشفى السنانية,General / multi-specialty,Outside (within 3 km),0.583,31.78888321,31.41864779
+18,Saad Medical Hospital,مستشفي سعد الطبي,General / multi-specialty,Outside (within 3 km),0.753,31.79678688,31.40231985

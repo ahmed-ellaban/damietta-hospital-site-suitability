@@ -1,0 +1,72 @@
+﻿name_original,hospital_en,category,confidence,decision,reason,lon,lat
+مستشفي السلام بدمياط,Al-Salam Hospital,hospital,0.951,kept,Kept,31.81143795,31.40903464
+مستشفي الدكتور الشربيني - للتوليد و جراحات و مناظير أمراض النساء,Dr. El-Sherbini Hospital,hospital,0.933,kept,Kept: highest confidence of 2 duplicate records,31.808161861282063,31.41496718094034
+مستشفى الهلال للتأمين الصحي,Al-Helal Health Insurance Hospital,hospital,0.91,kept,Kept,31.811171,31.41558837
+مستشفى المصري,Al-Masry Hospital,hospital,0.895,kept,Kept,31.8114999,31.4338014
+معهد اورام دمياط,Damietta Cancer Institute,hospital,0.89,kept,Kept,31.80221163,31.43780913
+المستشفى التخصصي بالأعصر,Damietta Specialized Hospital (Al-Aasr),hospital,0.863,kept,Kept: highest confidence of 4 duplicate records,31.800937840413074,31.43745865241101
+مستشفى الامل للصحه النفسية وعلاج الادمان بدمياط,Al-Amal Mental Health & Addiction Hospital,hospital,0.834,kept,Kept: highest confidence of 2 duplicate records,31.76800237663,31.388042207544
+مستشفى الامراض الصدرية,Damietta Chest Hospital,hospital,0.833,kept,Kept: highest confidence of 2 duplicate records,31.82049632,31.41710905
+مستشفي الصفا التخصصي,Al-Safa Specialized Hospital,hospital,0.832,kept,Kept: highest confidence of 2 duplicate records,31.801601809188583,31.424511258269497
+مستشفى النيل الدولى,Al-Nile International Hospital,hospital,0.814,kept,Kept,31.800820692715618,31.425558366783346
+مستشفي الرمد دمياط,Damietta Ophthalmology (Ramad) Hospital,hospital,0.806,kept,Kept: highest confidence of 2 duplicate records,31.810445416932556,31.414840501676927
+مستشفى الفيروز الفيروز للولاده,Al-Fayrouz Maternity Hospital,hospital,0.803,kept,Kept,31.801433486116306,31.4259687430719
+مستشفى دار الأمومه,Dar Al-Omouma Maternity Hospital,hospital,0.764,kept,Kept,31.800925599986783,31.426035850030203
+مستشفي سعد الطبي,Saad Medical Hospital,hospital,0.753,kept,Kept,31.79678688,31.40231985
+Damietta General Hospital,Damietta General Hospital,hospital,0.697,kept,Kept: 2 of 3 records agree on this position,31.80541277,31.41434845
+مستشفى البر التخصصي,Al-Bir Specialized Hospital,hospital,0.585,kept,Kept: highest confidence of 2 duplicate records,31.76273282500273,31.39632782500177
+مستشفى السنانية,Al-Sananiya Hospital,hospital,0.583,kept,Kept,31.78888321,31.41864779
+مستشفى طب الأعماق,Hyperbaric (Deep-Sea) Medicine Hospital,hospital,0.559,kept,Kept,31.80562176,31.42210013
+Queens Damietta,,hospital,0.923,excluded,"Name shows a clinic / centre / lab, not a hospital",31.80596088,31.41084081
+عيادة د يوسف المصري,,hospital,0.914,excluded,"Name shows a clinic / centre / lab, not a hospital",31.8074378,31.4272356
+Royal Dental Clinic,,hospital,0.904,excluded,"Name shows a clinic / centre / lab, not a hospital",31.81419829,31.41101918
+دكتور محمد أسامة حجازي استشاري الأنف والأذن والحنجرة,,hospital,0.894,excluded,"Name shows a clinic / centre / lab, not a hospital",31.81385274966867,31.42236585045989
+عيادة د.كارم محمود التاجوري لأمراض القلب وقسطرة الشرايين التاجية,,hospital,0.863,excluded,"Name shows a clinic / centre / lab, not a hospital",31.81223,31.40753
+ليمار التخصصي لطب وجراحة الأطفال - Lymar,,hospital,0.856,excluded,"Name shows a clinic / centre / lab, not a hospital",31.806643496156,31.430716684938
+مركز جنة للولادة و الحقن المجهري وأطفال الأنابيب فرع دمياط,,hospital,0.853,excluded,"Name shows a clinic / centre / lab, not a hospital",31.810098333270584,31.427407967018542
+مركز جنة للولادة و الحقن المجهري وأطفال الأنابيب فرع دمياط,,hospital,0.849,excluded,"Name shows a clinic / centre / lab, not a hospital",31.814943804047026,31.41942059235263
+Al Nokhba Specialized Center,,hospital,0.847,excluded,"Name shows a clinic / centre / lab, not a hospital",31.81502793,31.40838447
+عيادة هاشم للاسنان,,hospital,0.828,excluded,"Name shows a clinic / centre / lab, not a hospital",31.814943804047026,31.41942059235263
+مستشفى الصفا دمياط,Al-Safa Specialized Hospital,hospital,0.814,excluded,Duplicate of 'Al-Safa Specialized Hospital',31.80165561729314,31.42461856090309
+عيادة د/ محمد مفرح الفيومي لأمراض النساء والتوليد والعقم وطب الجنين,,hospital,0.814,excluded,"Name shows a clinic / centre / lab, not a hospital",31.809135,31.408566653603
+مستشفى الامل للصحه النفسية وعلاج الادمان بدمياط,Al-Amal Mental Health & Addiction Hospital,hospital,0.809,excluded,Duplicate of 'Al-Amal Mental Health & Addiction Hospital',31.801359199999993,31.436323899999998
+مركز الدكتور محمد سعدالدين الابحر,,hospital,0.806,excluded,"Name shows a clinic / centre / lab, not a hospital",31.8125558,31.406499
+Damietta Specialized Hospital,Damietta Specialized Hospital (Al-Aasr),hospital,0.781,excluded,Duplicate of 'Damietta Specialized Hospital (Al-Aasr)',31.80099618,31.43714041
+مركز اشعة دمياط سكان,,hospital,0.779,excluded,"Name shows a clinic / centre / lab, not a hospital",31.803422945182636,31.41069992403368
+مستشفى الشروق ٢٠٠٠,,automotive_service,0.773,excluded,"Overture category is 'automotive_service', not hospital",31.802673339844,31.399363152589
+مستشفى الاعصر بدمياط,Damietta Specialized Hospital (Al-Aasr),hospital,0.771,excluded,Duplicate of 'Damietta Specialized Hospital (Al-Aasr)',31.800966899849882,31.436450900458293
+مستشفى الاعصر بدمياط,Damietta Specialized Hospital (Al-Aasr),hospital,0.763,excluded,Duplicate of 'Damietta Specialized Hospital (Al-Aasr)',31.801171973348,31.438112978775
+مركز الجهاز الهضمي و القلب,,hospital,0.761,excluded,"Name shows a clinic / centre / lab, not a hospital",31.802113992804003,31.437043708520466
+مركز الدكتور اشرف مطر,,hospital,0.752,excluded,"Name shows a clinic / centre / lab, not a hospital",31.814780114902113,31.40840051631281
+مركز الفيروز للنساء والولادة والحقن المجهرى والاخصاب المساعد - بدمياط,,hospital,0.751,excluded,"Name shows a clinic / centre / lab, not a hospital",31.801042556763,31.426539177608
+دار الأسنان - أطفال,,hospital,0.743,excluded,"Name shows a clinic / centre / lab, not a hospital",31.814943804047026,31.41942059235263
+دار الأسنان - أطفال,,hospital,0.736,excluded,"Name shows a clinic / centre / lab, not a hospital",31.809985359978683,31.420903640010355
+مستشفى الصدر بدمياط,Damietta Chest Hospital,hospital,0.734,excluded,Duplicate of 'Damietta Chest Hospital',31.82038841,31.41744762
+مركز دمياط لعلاج الاورام,,hospital,0.73,excluded,"Name shows a clinic / centre / lab, not a hospital",31.80213668,31.43789845
+مركز دار الأمومة,,hospital,0.729,excluded,"Name shows a clinic / centre / lab, not a hospital",31.80220081,31.4253221
+معامل أوتولاب - د. حسام زغلول,,hospital,0.728,excluded,"Name shows a clinic / centre / lab, not a hospital",31.815419197083,31.419288124288
+عيادات د محمد اشرف القهوجى - لمناظير الأذن والأنف والحنجرة,,hospital,0.727,excluded,"Name shows a clinic / centre / lab, not a hospital",31.783447265625,31.45561100081
+Pets Steps Clinic,,hospital,0.726,excluded,"Name shows a clinic / centre / lab, not a hospital",31.80707627,31.42682241
+مركز طبي دكتور ايمن فؤاد,,hospital,0.726,excluded,"Name shows a clinic / centre / lab, not a hospital",31.8241251003816,31.41596980026465
+Damietta General Hospital,Damietta General Hospital,hospital,0.716,excluded,Duplicate of 'Damietta General Hospital',31.8109386,31.412087100000004
+Dr Abolyazid,,hospital,0.696,excluded,"Name shows a clinic / centre / lab, not a hospital",31.808579999999996,31.42918965
+معهد دمياط الابتدائي الزهري,,college_university,0.695,excluded,"Overture category is 'college_university', not hospital",31.804268773907417,31.42686555997542
+عيادة د.مصطفى نبهان لطب وجراحات الفم والأسنان والتجميل,,hospital,0.677,excluded,"Name shows a clinic / centre / lab, not a hospital",31.742477,31.4104597
+"SDC, Salama dental clinic د/أحمد سلامة",,hospital,0.677,excluded,"Name shows a clinic / centre / lab, not a hospital",31.8161900660466,31.41813682968464
+FayeDerma clinic,,hospital,0.648,excluded,"Name shows a clinic / centre / lab, not a hospital",31.813025894165,31.417106465761
+مستشفى دمياط العام,Damietta General Hospital,hospital,0.644,excluded,Duplicate of 'Damietta General Hospital',31.805355332757657,31.414378632863205
+El Ramad Hospital,Damietta Ophthalmology (Ramad) Hospital,hospital,0.644,excluded,Duplicate of 'Damietta Ophthalmology (Ramad) Hospital',31.81029006,31.41484703
+Sun dental laboratory _معمل أسنان الشمس,,hospital,0.636,excluded,"Name shows a clinic / centre / lab, not a hospital",31.811221583209,31.415886256265
+Sun dental laboratory _معمل أسنان الشمس,,hospital,0.602,excluded,"Name shows a clinic / centre / lab, not a hospital",31.814943804047026,31.41942059235263
+مستشفى الدكتور الشربينى,Dr. El-Sherbini Hospital,hospital,0.589,excluded,Duplicate of 'Dr. El-Sherbini Hospital',31.80786484,31.41486432
+د.هاني مهني استشاري جراحة القلب,,hospital,0.57,excluded,"Name shows a clinic / centre / lab, not a hospital",31.814943804047026,31.41942059235263
+مستشفي دار العيون بورسعيد,,hospital,0.565,excluded,Name refers to a Port Said facility; location in Damietta not confirmed,31.804904937744,31.41890358308
+عيادة طب وعلاج الألم الدكتور احمد امين عبد الغني,,hospital,0.565,excluded,"Name shows a clinic / centre / lab, not a hospital",31.814943804047026,31.41942059235263
+مستشفى البر التخصصي,Al-Bir Specialized Hospital,hospital,0.548,excluded,Duplicate of 'Al-Bir Specialized Hospital',31.79972919999101,31.443269900002008
+د شريف صلاح عيادة الروماتيزم والمناعة,,hospital,0.544,excluded,"Name shows a clinic / centre / lab, not a hospital",31.810537079672,31.421791771327
+المعهد الدولي البريطاني,,education,0.541,excluded,"Overture category is 'education', not hospital",31.80364164,31.42808876
+مركز زهران للعيون,,hospital,0.515,excluded,"Name shows a clinic / centre / lab, not a hospital",31.81203995,31.41079487
+المركز الطبى للأطفال,,hospital,0.507,excluded,"Name shows a clinic / centre / lab, not a hospital",31.80209862,31.42543309
+مركز البرجيسي للعلاج الطبيعي,,hospital,0.499,excluded,"Name shows a clinic / centre / lab, not a hospital",31.81913658,31.41846134
+الوحدة الصحية ومركز طب الاسرة بشطا,,hospital,0.441,excluded,"Name shows a clinic / centre / lab, not a hospital",31.87072006,31.41107679
+Royal Center for Diagnostic Radiology,,hospital,0.398,excluded,"Name shows a clinic / centre / lab, not a hospital",31.80663606,31.42634675

@@ -1,0 +1,271 @@
+﻿cell_id,district_en,sheyakha_name,area_km2,population,density_km2,nearest_general,dist_general_m,nearest_any,dist_any_m,road_zone,s_pop,s_hosp,s_road,score,suitability,score_equal_w,score_any_hosp
+1,Kism Awal Damietta (District 1),اول,0.032222192994236946,61,1893,Al-Sananiya Hospital,953,Al-Sananiya Hospital,953,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+2,Kism Awal Damietta (District 1),اول,0.02334548348238133,216,9252,Al-Sananiya Hospital,1091,Al-Sananiya Hospital,1091,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.8
+3,Kism Awal Damietta (District 1),اول,0.018790519607186317,51,2714,Al-Sananiya Hospital,735,Al-Sananiya Hospital,735,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+4,Kism Awal Damietta (District 1),اول,0.06230857973712683,2200,35308,Al-Sananiya Hospital,906,Al-Sananiya Hospital,906,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+5,Kism Awal Damietta (District 1),اول,0.020188777396474032,506,25063,Saad Medical Hospital,970,Saad Medical Hospital,970,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+6,Kism Thani Damietta (District 2),رابع,0.007282832061424852,41,5630,Damietta Specialized Hospital (Al-Aasr),769,Damietta Specialized Hospital (Al-Aasr),769,250 - 500 m,2,2,3,2.2,2 Moderately suitable,2.33,2.2
+7,Kism Thani Damietta (District 2),رابع,0.009268900081187487,102,11005,Damietta Specialized Hospital (Al-Aasr),849,Damietta Specialized Hospital (Al-Aasr),849,250 - 500 m,2,2,3,2.2,2 Moderately suitable,2.33,2.2
+8,Kism Thani Damietta (District 2),رابع,0.010922370781540871,140,12818,Al-Nile International Hospital,895,Dar Al-Omouma Maternity Hospital,873,250 - 500 m,2,2,3,2.2,2 Moderately suitable,2.33,2.2
+9,Kism Thani Damietta (District 2),رابع,0.01914285176165402,232,12119,Al-Nile International Hospital,800,Dar Al-Omouma Maternity Hospital,787,500 - 1000 m,2,2,2,2.0,2 Moderately suitable,2.0,2.0
+10,,,0.00891900031382963,304,34085,Al-Nile International Hospital,718,Al-Nile International Hospital,718,,3,2,1,2.2,2 Moderately suitable,2.0,2.2
+11,Kism Thani Damietta (District 2),رابع,0.030999506558865308,837,27000,Al-Sananiya Hospital,736,Al-Sananiya Hospital,736,250 - 500 m,3,2,3,2.6,2 Moderately suitable,2.67,2.6
+12,Kism Thani Damietta (District 2),رابع,0.023312624425843358,1523,65329,Al-Sananiya Hospital,553,Al-Sananiya Hospital,553,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+13,Kism Thani Damietta (District 2),رابع,0.01751214603704214,732,41800,Al-Sananiya Hospital,436,Al-Sananiya Hospital,436,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+14,Kism Thani Damietta (District 2),رابع,0.028398996369034053,658,23170,Al-Sananiya Hospital,439,Al-Sananiya Hospital,439,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+15,Kism Thani Damietta (District 2),رابع,0.011802173475027085,1,85,Al-Sananiya Hospital,585,Al-Sananiya Hospital,585,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+16,Kism Awal Damietta (District 1),اول,0.05628874541337788,1285,22829,Al-Sananiya Hospital,750,Al-Sananiya Hospital,750,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+17,Kism Awal Damietta (District 1),اول,0.06249999999999255,2494,39904,Al-Sananiya Hospital,965,Al-Sananiya Hospital,965,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+18,Kism Awal Damietta (District 1),اول,0.029627661216363312,1307,44114,Saad Medical Hospital,831,Saad Medical Hospital,831,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+19,Kism Thani Damietta (District 2),رابع,0.0590927496016249,592,10018,Damietta Specialized Hospital (Al-Aasr),612,Damietta Specialized Hospital (Al-Aasr),612,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+20,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1853,29648,Damietta Specialized Hospital (Al-Aasr),743,Damietta Specialized Hospital (Al-Aasr),743,250 - 500 m,3,2,3,2.6,2 Moderately suitable,2.67,2.6
+21,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1292,20672,Al-Nile International Hospital,809,Dar Al-Omouma Maternity Hospital,778,250 - 500 m,3,2,3,2.6,2 Moderately suitable,2.67,2.6
+22,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2505,40080,Al-Nile International Hospital,647,Dar Al-Omouma Maternity Hospital,630,250 - 500 m,4,2,3,3.0,1 Highly suitable,3.0,3.0
+23,Kism Thani Damietta (District 2),رابع,0.06080696799073275,1848,30391,Al-Nile International Hospital,553,Al-Nile International Hospital,553,250 - 500 m,3,2,3,2.6,2 Moderately suitable,2.67,2.6
+24,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1394,22304,Al-Nile International Hospital,569,Al-Nile International Hospital,569,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+25,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1975,31600,Al-Nile International Hospital,680,Al-Nile International Hospital,680,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+26,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1335,21360,Al-Sananiya Hospital,604,Al-Sananiya Hospital,604,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+27,Kism Thani Damietta (District 2),رابع,0.06249999999999255,498,7968,Al-Sananiya Hospital,615,Al-Sananiya Hospital,615,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+28,Kism Thani Damietta (District 2),رابع,0.06249999999999255,82,1312,Al-Sananiya Hospital,718,Al-Sananiya Hospital,718,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+29,Kism Awal Damietta (District 1),اول,0.06249999999999255,2233,35728,Al-Sananiya Hospital,882,Al-Sananiya Hospital,882,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+30,Kism Awal Damietta (District 1),اول,0.06249999999999255,306,4896,Saad Medical Hospital,927,Saad Medical Hospital,927,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+31,Kism Awal Damietta (District 1),اول,0.023277741224776955,1012,43475,Saad Medical Hospital,758,Saad Medical Hospital,758,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+32,Kism Thani Damietta (District 2),رابع,0.025426333058804273,0,0,Damietta Specialized Hospital (Al-Aasr),583,Damietta Specialized Hospital (Al-Aasr),583,0 - 250 m,0,2,4,0.0,4 Unsuitable,0.0,0.0
+33,Kism Thani Damietta (District 2),رابع,0.023180294467896222,0,0,Damietta Specialized Hospital (Al-Aasr),371,Damietta Specialized Hospital (Al-Aasr),371,0 - 250 m,0,1,4,0.0,4 Unsuitable,0.0,0.0
+34,Kism Thani Damietta (District 2),رابع,0.02356605114512611,0,0,Damietta Specialized Hospital (Al-Aasr),260,Damietta Specialized Hospital (Al-Aasr),260,0 - 250 m,0,1,4,0.0,4 Unsuitable,0.0,0.0
+35,Kism Thani Damietta (District 2),رابع,0.06249999999999255,28,448,Damietta Specialized Hospital (Al-Aasr),392,Damietta Specialized Hospital (Al-Aasr),392,0 - 250 m,1,1,4,1.6,3 Less suitable,2.0,1.6
+36,Kism Thani Damietta (District 2),رابع,0.06249999999999255,439,7024,Damietta Specialized Hospital (Al-Aasr),573,Damietta Specialized Hospital (Al-Aasr),573,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+37,Kism Thani Damietta (District 2),رابع,0.06249999999999255,866,13856,Al-Nile International Hospital,666,Dar Al-Omouma Maternity Hospital,624,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+38,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2036,32576,Al-Nile International Hospital,456,Dar Al-Omouma Maternity Hospital,425,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+39,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2351,37616,Al-Nile International Hospital,312,Dar Al-Omouma Maternity Hospital,311,250 - 500 m,4,1,3,2.6,2 Moderately suitable,2.67,2.6
+40,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1712,27392,Al-Nile International Hospital,335,Al-Nile International Hospital,335,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+41,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1756,28096,Al-Safa Specialized Hospital,469,Al-Safa Specialized Hospital,469,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+42,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2328,37248,Al-Safa Specialized Hospital,652,Al-Safa Specialized Hospital,652,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+43,Kism Thani Damietta (District 2),رابع,0.06249999999999255,578,9248,Damietta General Hospital,798,Damietta General Hospital,798,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+44,Kism Awal Damietta (District 1),اول,0.06249999999999255,183,2928,Damietta General Hospital,726,Damietta General Hospital,726,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+45,Kism Awal Damietta (District 1),اول,0.06249999999999255,1350,21600,Damietta General Hospital,737,Damietta General Hospital,737,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+46,Kism Awal Damietta (District 1),اول,0.06249999999999255,713,11408,Damietta General Hospital,827,Damietta General Hospital,827,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+47,Kism Awal Damietta (District 1),اول,0.01640375898861326,139,8474,Saad Medical Hospital,766,Saad Medical Hospital,766,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+48,Kism Thani Damietta (District 2),رابع,0.05401252555958927,316,5850,Damietta Specialized Hospital (Al-Aasr),518,Damietta Cancer Institute,516,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+49,Kism Thani Damietta (District 2),رابع,0.06249999999999255,476,7616,Damietta Specialized Hospital (Al-Aasr),286,Damietta Specialized Hospital (Al-Aasr),286,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+50,Kism Thani Damietta (District 2),رابع,0.06249999999999255,555,8880,Damietta Specialized Hospital (Al-Aasr),78,Damietta Specialized Hospital (Al-Aasr),78,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+51,Kism Thani Damietta (District 2),رابع,0.06249999999999255,504,8064,Damietta Specialized Hospital (Al-Aasr),235,Damietta Specialized Hospital (Al-Aasr),235,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+52,Kism Thani Damietta (District 2),رابع,0.06249999999999255,113,1808,Damietta Specialized Hospital (Al-Aasr),479,Damietta Specialized Hospital (Al-Aasr),479,0 - 250 m,1,1,4,1.6,3 Less suitable,2.0,1.6
+53,Kism Thani Damietta (District 2),رابع,0.06249999999999255,21,336,Al-Nile International Hospital,598,Dar Al-Omouma Maternity Hospital,546,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+54,Kism Thani Damietta (District 2),رابع,0.06249999999999255,246,3936,Al-Nile International Hospital,349,Dar Al-Omouma Maternity Hospital,299,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+55,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1733,27728,Al-Nile International Hospital,107,Dar Al-Omouma Maternity Hospital,72,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+56,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1148,18368,Al-Safa Specialized Hospital,126,Al-Safa Specialized Hospital,126,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+57,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1584,25344,Al-Safa Specialized Hospital,311,Al-Safa Specialized Hospital,311,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+58,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2108,33728,Al-Safa Specialized Hospital,551,Al-Safa Specialized Hospital,551,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+59,Kism Thani Damietta (District 2),رابع,0.06249999999999255,251,4016,Damietta General Hospital,582,Damietta General Hospital,582,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+60,Kism Awal Damietta (District 1),اول,0.06249999999999255,1137,18192,Damietta General Hospital,479,Damietta General Hospital,479,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+61,Kism Awal Damietta (District 1),اول,0.06249999999999255,3853,61648,Damietta General Hospital,496,Damietta General Hospital,496,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+62,Kism Awal Damietta (District 1),اول,0.06249999999999255,3201,51216,Damietta General Hospital,622,Damietta General Hospital,622,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+63,Kism Awal Damietta (District 1),اول,0.04838098250579834,187,3865,Damietta General Hospital,783,Damietta General Hospital,783,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+64,Kism Awal Damietta (District 1),اول,0.03811567272824049,65,1705,Saad Medical Hospital,588,Saad Medical Hospital,588,250 - 500 m,1,2,3,1.8,3 Less suitable,2.0,1.8
+65,Kism Awal Damietta (District 1),اول,0.03514390324628353,386,10983,Saad Medical Hospital,452,Saad Medical Hospital,452,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+66,Kism Thani Damietta (District 2),رابع,0.03004899342511222,114,3794,Damietta Specialized Hospital (Al-Aasr),492,Damietta Cancer Institute,428,250 - 500 m,1,1,3,1.4,3 Less suitable,1.67,1.4
+67,Kism Thani Damietta (District 2),رابع,0.06249999999999255,730,11680,Damietta Specialized Hospital (Al-Aasr),329,Damietta Cancer Institute,246,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+68,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1764,28224,Damietta Specialized Hospital (Al-Aasr),179,Damietta Cancer Institute,57,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+69,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2004,32064,Damietta Specialized Hospital (Al-Aasr),285,Damietta Cancer Institute,267,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+70,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1193,19088,Damietta Specialized Hospital (Al-Aasr),505,Damietta Specialized Hospital (Al-Aasr),505,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+71,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1458,23328,Al-Nile International Hospital,629,Al-Fayrouz Maternity Hospital,570,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+72,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2903,46448,Al-Nile International Hospital,401,Al-Fayrouz Maternity Hospital,334,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+73,Kism Thani Damietta (District 2),رابع,0.06249999999999255,876,14016,Al-Nile International Hospital,224,Al-Fayrouz Maternity Hospital,153,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+74,Kism Thani Damietta (District 2),رابع,0.06249999999999255,465,7440,Al-Safa Specialized Hospital,135,Al-Safa Specialized Hospital,135,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+75,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1247,19952,Al-Safa Specialized Hospital,315,Hyperbaric (Deep-Sea) Medicine Hospital,250,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+76,Kism Thani Damietta (District 2),رابع,0.06249999999999255,955,15280,Al-Safa Specialized Hospital,553,Hyperbaric (Deep-Sea) Medicine Hospital,365,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.0
+77,Kism Thani Damietta (District 2),رابع,0.06249999999999255,30,480,Damietta General Hospital,408,Damietta General Hospital,408,0 - 250 m,1,1,4,1.6,3 Less suitable,2.0,1.6
+78,Kism Awal Damietta (District 1),اول,0.06249999999999255,1218,19488,Damietta General Hospital,239,Damietta General Hospital,239,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+79,Kism Awal Damietta (District 1),اول,0.06249999999999255,10,160,Damietta General Hospital,270,Damietta General Hospital,270,0 - 250 m,1,1,4,1.6,3 Less suitable,2.0,1.6
+80,Kism Awal Damietta (District 1),اول,0.06249999999999255,2193,35088,Damietta General Hospital,463,Damietta General Hospital,463,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+81,Kism Awal Damietta (District 1),اول,0.06249999999999255,147,2352,Damietta General Hospital,693,Damietta General Hospital,693,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+82,Kism Awal Damietta (District 1),اول,0.06249999999999255,39,624,Saad Medical Hospital,743,Saad Medical Hospital,743,250 - 500 m,1,2,3,1.8,3 Less suitable,2.0,1.8
+83,Kism Awal Damietta (District 1),اول,0.062227694482684136,130,2089,Saad Medical Hospital,637,Saad Medical Hospital,637,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+84,Kism Thani Damietta (District 2),رابع,0.01933545446387306,447,23118,Damietta Specialized Hospital (Al-Aasr),607,Damietta Cancer Institute,501,250 - 500 m,3,2,3,2.6,2 Moderately suitable,2.67,2.6
+85,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1188,19008,Damietta Specialized Hospital (Al-Aasr),509,Damietta Cancer Institute,388,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.0
+86,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2045,32720,Damietta Specialized Hospital (Al-Aasr),428,Damietta Cancer Institute,306,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+87,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2442,39072,Damietta Specialized Hospital (Al-Aasr),482,Damietta Cancer Institute,402,250 - 500 m,4,1,3,2.6,2 Moderately suitable,2.67,2.6
+88,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1614,25824,Al-Masry Hospital,575,Al-Masry Hospital,575,250 - 500 m,3,2,3,2.6,2 Moderately suitable,2.67,2.6
+89,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2548,40768,Al-Masry Hospital,649,Al-Masry Hospital,649,250 - 500 m,4,2,3,3.0,1 Highly suitable,3.0,3.0
+90,Kism Thani Damietta (District 2),رابع,0.06249999999999255,8631,138096,Al-Nile International Hospital,570,Al-Fayrouz Maternity Hospital,496,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+91,Kism Thani Damietta (District 2),رابع,0.06249999999999255,7925,126800,Al-Safa Specialized Hospital,435,Al-Fayrouz Maternity Hospital,397,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+92,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1960,31360,Al-Safa Specialized Hospital,382,Hyperbaric (Deep-Sea) Medicine Hospital,234,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+93,Kism Thani Damietta (District 2),رابع,0.06249999999999255,704,11264,Al-Safa Specialized Hospital,476,Hyperbaric (Deep-Sea) Medicine Hospital,16,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+94,Kism Thani Damietta (District 2),رابع,0.06249999999999255,208,3328,Damietta General Hospital,594,Hyperbaric (Deep-Sea) Medicine Hospital,266,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,1.6
+95,Kism Thani Damietta (District 2),رابع,0.06249999999999255,29,464,Damietta General Hospital,344,Damietta General Hospital,344,0 - 250 m,1,1,4,1.6,3 Less suitable,2.0,1.6
+96,Kism Awal Damietta (District 1),اول,0.06249999999999255,1493,23888,Damietta General Hospital,98,Damietta General Hospital,98,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+97,Kism Awal Damietta (District 1),اول,0.06249999999999255,4641,74256,Damietta General Hospital,160,Damietta General Hospital,160,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+98,Kism Awal Damietta (District 1),اول,0.06249999999999255,2651,42416,Damietta General Hospital,408,Damietta General Hospital,408,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+99,Kism Awal Damietta (District 1),اول,0.06249999999999255,1502,24032,Al-Salam Hospital,540,Al-Salam Hospital,540,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+100,Kism Awal Damietta (District 1),اول,0.06249999999999255,1582,25312,Al-Salam Hospital,621,Al-Salam Hospital,621,250 - 500 m,3,2,3,2.6,2 Moderately suitable,2.67,2.6
+101,Kism Awal Damietta (District 1),اول,0.055333409658417106,129,2331,Al-Salam Hospital,769,Al-Salam Hospital,769,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+102,Kism Thani Damietta (District 2),رابع,0.062423860279202464,534,8554,Damietta Specialized Hospital (Al-Aasr),731,Damietta Cancer Institute,605,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+103,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1967,31472,Al-Masry Hospital,548,Al-Masry Hospital,548,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+104,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2401,38416,Al-Masry Hospital,376,Al-Masry Hospital,376,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+105,Kism Thani Damietta (District 2),رابع,0.06249999999999255,1708,27328,Al-Masry Hospital,327,Al-Masry Hospital,327,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+106,Kism Thani Damietta (District 2),رابع,0.06249999999999255,2655,42480,Al-Masry Hospital,445,Al-Masry Hospital,445,250 - 500 m,4,1,3,2.6,2 Moderately suitable,2.67,2.6
+107,Kism Thani Damietta (District 2),رابع,0.06249999999999255,8441,135056,Al-Masry Hospital,643,Al-Masry Hospital,643,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+108,Kism Thani Damietta (District 2),رابع,0.06249999999999255,10514,168224,Al-Safa Specialized Hospital,665,Hyperbaric (Deep-Sea) Medicine Hospital,545,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+109,Kism Thani Damietta (District 2),رابع,0.06249999999999255,7802,124832,Al-Safa Specialized Hospital,631,Hyperbaric (Deep-Sea) Medicine Hospital,343,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+110,Kism Thani Damietta (District 2),رابع,0.06249999999999255,7561,120976,Al-Safa Specialized Hospital,692,Hyperbaric (Deep-Sea) Medicine Hospital,251,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+111,Kism Thani Damietta (District 2),رابع,0.06249999999999255,637,10192,Al-Helal Health Insurance Hospital,534,Hyperbaric (Deep-Sea) Medicine Hospital,365,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.0
+112,Kism Thani Damietta (District 2),رابع,0.06249999999999255,209,3344,Al-Helal Health Insurance Hospital,342,Dr. El-Sherbini Hospital,278,0 - 250 m,1,1,4,1.6,3 Less suitable,2.0,1.6
+113,Kism Awal Damietta (District 1),اول,0.06249999999999255,2765,44240,Al-Helal Health Insurance Hospital,272,Dr. El-Sherbini Hospital,33,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+114,Kism Awal Damietta (District 1),اول,0.06249999999999255,6763,108208,Damietta General Hospital,321,Dr. El-Sherbini Hospital,223,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+115,Kism Awal Damietta (District 1),اول,0.06249999999999255,3225,51600,Al-Salam Hospital,343,Al-Salam Hospital,343,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+116,Kism Awal Damietta (District 1),اول,0.06249999999999255,1857,29712,Al-Salam Hospital,293,Al-Salam Hospital,293,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+117,Kism Awal Damietta (District 1),اول,0.06249999999999255,2354,37664,Al-Salam Hospital,423,Al-Salam Hospital,423,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+118,Kism Awal Damietta (District 1),اول,0.03781095621279255,644,17032,Al-Salam Hospital,597,Al-Salam Hospital,597,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+119,Kism Thani Damietta (District 2),رابع,0.05462200163820386,440,8055,Al-Masry Hospital,700,Al-Masry Hospital,700,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+120,Kism Thani Damietta (District 2),رابع,0.049005310790359975,1378,28119,Al-Masry Hospital,449,Al-Masry Hospital,449,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+121,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1323,21168,Al-Masry Hospital,206,Al-Masry Hospital,206,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+122,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1473,23568,Al-Masry Hospital,92,Al-Masry Hospital,92,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+123,Kism Thani Damietta (District 2),رابع,0.06249999999999255,3315,53040,Al-Masry Hospital,315,Al-Masry Hospital,315,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+124,Kism Thani Damietta (District 2),رابع,0.06249999999999255,9080,145280,Al-Masry Hospital,561,Al-Masry Hospital,561,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+125,Kism Thani Damietta (District 2),رابع,0.06249999999999255,16477,263632,Al-Masry Hospital,810,Hyperbaric (Deep-Sea) Medicine Hospital,696,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+126,Kism Thani Damietta (District 2),رابع,0.06249999999999255,11136,178176,Al-Safa Specialized Hospital,881,Hyperbaric (Deep-Sea) Medicine Hospital,553,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+127,Kism Thani Damietta (District 2),رابع,0.06249999999999255,15688,251008,Al-Helal Health Insurance Hospital,712,Hyperbaric (Deep-Sea) Medicine Hospital,501,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+128,Kism Awal Damietta (District 1),ثان,0.06249999999999255,6044,96704,Al-Helal Health Insurance Hospital,462,Al-Helal Health Insurance Hospital,462,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+129,Kism Awal Damietta (District 1),ثان,0.06249999999999255,2699,43184,Al-Helal Health Insurance Hospital,213,Al-Helal Health Insurance Hospital,213,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+130,Kism Awal Damietta (District 1),اول,0.06249999999999255,5393,86288,Al-Helal Health Insurance Hospital,43,Al-Helal Health Insurance Hospital,43,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+131,Kism Awal Damietta (District 1),اول,0.06249999999999255,6750,108000,Al-Helal Health Insurance Hospital,289,Damietta Ophthalmology (Ramad) Hospital,212,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+132,Kism Awal Damietta (District 1),اول,0.06249999999999255,4042,64672,Al-Salam Hospital,192,Al-Salam Hospital,192,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+133,Kism Awal Damietta (District 1),اول,0.06249999999999255,3519,56304,Al-Salam Hospital,72,Al-Salam Hospital,72,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+134,Kism Awal Damietta (District 1),اول,0.06249999999999255,2152,34432,Al-Salam Hospital,314,Al-Salam Hospital,314,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+135,Kism Awal Damietta (District 1),اول,0.01650082115624007,301,18242,Al-Salam Hospital,476,Al-Salam Hospital,476,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+136,Kism Thani Damietta (District 2),ثالث,0.04388511570421606,1043,23767,Al-Masry Hospital,230,Al-Masry Hospital,230,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+137,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1537,24592,Al-Masry Hospital,187,Al-Masry Hospital,187,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+138,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,2168,34688,Al-Masry Hospital,355,Al-Masry Hospital,355,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+139,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1066,17056,Al-Masry Hospital,585,Al-Masry Hospital,585,0 - 250 m,2,2,4,2.4,2 Moderately suitable,2.67,2.4
+140,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,8035,128560,Al-Masry Hospital,826,Al-Masry Hospital,826,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+141,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,9139,146224,Al-Helal Health Insurance Hospital,989,Hyperbaric (Deep-Sea) Medicine Hospital,786,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+142,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,13064,209024,Al-Helal Health Insurance Hospital,748,Al-Helal Health Insurance Hospital,748,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+143,Kism Awal Damietta (District 1),ثان,0.06249999999999255,9129,146064,Al-Helal Health Insurance Hospital,516,Al-Helal Health Insurance Hospital,516,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+144,Kism Awal Damietta (District 1),ثان,0.06249999999999255,5495,87920,Al-Helal Health Insurance Hospital,313,Al-Helal Health Insurance Hospital,313,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+145,Kism Awal Damietta (District 1),اول,0.06249999999999255,8021,128336,Al-Helal Health Insurance Hospital,234,Al-Helal Health Insurance Hospital,234,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+146,Kism Awal Damietta (District 1),اول,0.06249999999999255,7900,126400,Al-Helal Health Insurance Hospital,369,Damietta Ophthalmology (Ramad) Hospital,365,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+147,Kism Awal Damietta (District 1),اول,0.06249999999999255,4221,67536,Al-Salam Hospital,285,Al-Salam Hospital,285,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+148,Kism Awal Damietta (District 1),اول,0.06249999999999255,3722,59552,Al-Salam Hospital,222,Al-Salam Hospital,222,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+149,Kism Awal Damietta (District 1),اول,0.06249999999999255,1078,17248,Al-Salam Hospital,378,Al-Salam Hospital,378,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+150,Kism Thani Damietta (District 2),ثالث,0.037801420937214045,315,8333,Al-Masry Hospital,456,Al-Masry Hospital,456,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+151,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,877,14032,Al-Masry Hospital,432,Al-Masry Hospital,432,0 - 250 m,2,1,4,2.0,2 Moderately suitable,2.33,2.0
+152,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1479,23664,Al-Masry Hospital,526,Al-Masry Hospital,526,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+153,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1548,24768,Al-Masry Hospital,702,Al-Masry Hospital,702,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+154,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,4441,71056,Al-Masry Hospital,913,Al-Masry Hospital,913,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+155,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,9200,147200,Al-Helal Health Insurance Hospital,1075,Damietta Chest Hospital,900,0 - 250 m,4,3,4,3.6,1 Highly suitable,3.67,3.2
+156,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,12304,196864,Al-Helal Health Insurance Hospital,859,Damietta Chest Hospital,687,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+157,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,12345,197520,Al-Helal Health Insurance Hospital,667,Damietta Chest Hospital,507,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+158,Kism Awal Damietta (District 1),ثان,0.06249999999999255,5424,86784,Al-Helal Health Insurance Hospital,525,Damietta Chest Hospital,411,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+159,Kism Awal Damietta (District 1),اول,0.06249999999999255,8325,133200,Al-Helal Health Insurance Hospital,482,Damietta Chest Hospital,453,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+160,Kism Awal Damietta (District 1),اول,0.06249999999999255,6061,96976,Al-Helal Health Insurance Hospital,561,Al-Helal Health Insurance Hospital,561,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+161,Kism Awal Damietta (District 1),اول,0.06249999999999255,1656,26496,Al-Salam Hospital,500,Al-Salam Hospital,500,0 - 250 m,3,1,4,2.4,2 Moderately suitable,2.67,2.4
+162,Kism Awal Damietta (District 1),اول,0.06249999999999255,2373,37968,Al-Salam Hospital,468,Al-Salam Hospital,468,0 - 250 m,4,1,4,2.8,2 Moderately suitable,3.0,2.8
+163,Kism Awal Damietta (District 1),اول,0.05958332513810694,1257,21097,Al-Salam Hospital,553,Al-Salam Hospital,553,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+164,Kism Thani Damietta (District 2),ثالث,0.008248239282727242,2,242,Al-Masry Hospital,806,Al-Masry Hospital,806,250 - 500 m,1,2,3,1.8,3 Less suitable,2.0,1.8
+165,Kism Thani Damietta (District 2),ثالث,0.05723204848705232,10,175,Al-Masry Hospital,710,Al-Masry Hospital,710,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+166,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,242,3872,Al-Masry Hospital,680,Al-Masry Hospital,680,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+167,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1264,20224,Al-Masry Hospital,744,Al-Masry Hospital,744,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+168,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1488,23808,Al-Masry Hospital,877,Al-Masry Hospital,877,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+169,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1927,30832,Al-Masry Hospital,1054,Al-Masry Hospital,1054,0 - 250 m,3,3,4,3.2,1 Highly suitable,3.33,3.2
+170,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,8654,138464,Al-Helal Health Insurance Hospital,1208,Damietta Chest Hospital,818,0 - 250 m,4,3,4,3.6,1 Highly suitable,3.67,3.2
+171,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,10835,173360,Al-Helal Health Insurance Hospital,1020,Damietta Chest Hospital,575,0 - 250 m,4,3,4,3.6,1 Highly suitable,3.67,3.2
+172,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,11105,177680,Al-Helal Health Insurance Hospital,865,Damietta Chest Hospital,341,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+173,Kism Awal Damietta (District 1),ثان,0.06249999999999255,4931,78896,Al-Helal Health Insurance Hospital,761,Damietta Chest Hospital,166,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+174,Kism Awal Damietta (District 1),ثان,0.06249999999999255,4090,65440,Al-Helal Health Insurance Hospital,732,Damietta Chest Hospital,252,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+175,Kism Awal Damietta (District 1),ثان,0.06249999999999255,2749,43984,Al-Helal Health Insurance Hospital,786,Damietta Chest Hospital,474,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+176,Kism Awal Damietta (District 1),اول,0.06249999999999255,1800,28800,Al-Salam Hospital,738,Damietta Chest Hospital,715,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+177,Kism Awal Damietta (District 1),اول,0.06249999999999255,2097,33552,Al-Salam Hospital,716,Al-Salam Hospital,716,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+178,Kism Awal Damietta (District 1),اول,0.048650634624041615,1106,22734,Al-Salam Hospital,762,Al-Salam Hospital,762,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+179,Kism Thani Damietta (District 2),ثالث,0.02039956729006767,10,490,Al-Masry Hospital,864,Al-Masry Hospital,864,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+180,Kism Thani Damietta (District 2),ثالث,0.04773101747956872,107,2242,Al-Masry Hospital,909,Al-Masry Hospital,909,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+181,Kism Thani Damietta (District 2),ثالث,0.061805013117849826,107,1731,Al-Masry Hospital,976,Al-Masry Hospital,976,0 - 250 m,1,2,4,2.0,2 Moderately suitable,2.33,2.0
+182,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,890,14240,Al-Masry Hospital,1082,Al-Masry Hospital,1082,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.8
+183,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1118,17888,Al-Masry Hospital,1230,Damietta Chest Hospital,1057,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.8
+184,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,3440,55040,Al-Helal Health Insurance Hospital,1374,Damietta Chest Hospital,808,0 - 250 m,4,3,4,3.6,1 Highly suitable,3.67,3.2
+185,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,6636,106176,Al-Helal Health Insurance Hospital,1212,Damietta Chest Hospital,560,0 - 250 m,4,3,4,3.6,1 Highly suitable,3.67,3.2
+186,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,7467,119472,Al-Helal Health Insurance Hospital,1084,Damietta Chest Hospital,317,0 - 250 m,4,3,4,3.6,1 Highly suitable,3.67,2.8
+187,Kism Awal Damietta (District 1),ثان,0.06249999999999255,965,15440,Al-Helal Health Insurance Hospital,1004,Damietta Chest Hospital,107,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.0
+188,Kism Awal Damietta (District 1),ثان,0.06249999999999255,2372,37952,Al-Helal Health Insurance Hospital,982,Damietta Chest Hospital,218,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,2.8
+189,Kism Awal Damietta (District 1),ثان,0.06249999999999255,2150,34400,Al-Helal Health Insurance Hospital,1022,Damietta Chest Hospital,457,0 - 250 m,3,3,4,3.2,1 Highly suitable,3.33,2.4
+190,Kism Awal Damietta (District 1),ثان,0.06249999999999255,1312,20992,Al-Salam Hospital,982,Damietta Chest Hospital,703,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+191,Kism Awal Damietta (District 1),اول,0.06200629825386405,2258,36416,Al-Salam Hospital,964,Damietta Chest Hospital,951,0 - 250 m,3,2,4,2.8,2 Moderately suitable,3.0,2.8
+192,Kism Awal Damietta (District 1),اول,0.019221691683232785,790,41099,Al-Salam Hospital,948,Al-Salam Hospital,948,0 - 250 m,4,2,4,3.2,1 Highly suitable,3.33,3.2
+193,Kism Thani Damietta (District 2),ثالث,0.04167599280439317,192,4607,Al-Masry Hospital,1311,Damietta Chest Hospital,1311,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.8
+194,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,483,7728,Al-Masry Hospital,1428,Damietta Chest Hospital,1107,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.8
+195,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1415,22640,Al-Helal Health Insurance Hospital,1562,Damietta Chest Hospital,873,0 - 250 m,3,4,4,3.6,1 Highly suitable,3.67,2.8
+196,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,2287,36592,Al-Helal Health Insurance Hospital,1422,Damietta Chest Hospital,650,0 - 250 m,3,3,4,3.2,1 Highly suitable,3.33,2.8
+197,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,2135,34160,Al-Helal Health Insurance Hospital,1315,Damietta Chest Hospital,457,0 - 250 m,3,3,4,3.2,1 Highly suitable,3.33,2.4
+198,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1192,19072,Al-Helal Health Insurance Hospital,1249,Damietta Chest Hospital,347,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.0
+199,Kism Awal Damietta (District 1),ثان,0.06249999999999255,2241,35856,Al-Helal Health Insurance Hospital,1232,Damietta Chest Hospital,395,0 - 250 m,3,3,4,3.2,1 Highly suitable,3.33,2.4
+200,Kism Awal Damietta (District 1),ثان,0.06249999999999255,726,11616,Al-Helal Health Insurance Hospital,1264,Damietta Chest Hospital,564,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.4
+201,Kism Awal Damietta (District 1),ثان,0.05567623534685373,670,12034,Al-Salam Hospital,1219,Damietta Chest Hospital,763,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.4
+202,Kism Awal Damietta (District 1),اول,0.01608970806053281,549,34121,Al-Salam Hospital,1137,Damietta Chest Hospital,935,0 - 250 m,3,3,4,3.2,1 Highly suitable,3.33,2.8
+203,Kism Thani Damietta (District 2),ثالث,0.05969774776804447,95,1591,Al-Masry Hospital,1539,Damietta Chest Hospital,1429,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.2
+204,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,430,6880,Al-Masry Hospital,1640,Damietta Chest Hospital,1208,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.8
+205,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1168,18688,Al-Helal Health Insurance Hospital,1766,Damietta Chest Hospital,998,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.4
+206,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1163,18608,Al-Helal Health Insurance Hospital,1643,Damietta Chest Hospital,810,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.4
+207,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,120,1920,Al-Helal Health Insurance Hospital,1551,Damietta Chest Hospital,665,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.0
+208,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,104,1664,Al-Helal Health Insurance Hospital,1496,Damietta Chest Hospital,595,0 - 250 m,1,3,4,2.4,2 Moderately suitable,2.67,2.0
+209,Kism Awal Damietta (District 1),ثان,0.06249999999999255,784,12544,Al-Helal Health Insurance Hospital,1481,Damietta Chest Hospital,625,0 - 250 m,2,3,4,2.8,2 Moderately suitable,3.0,2.4
+210,Kism Awal Damietta (District 1),ثان,0.06249999999999255,574,9184,Al-Helal Health Insurance Hospital,1509,Damietta Chest Hospital,743,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.4
+211,Kism Awal Damietta (District 1),ثان,0.04937693861620128,66,1337,Al-Salam Hospital,1487,Damietta Chest Hospital,902,0 - 250 m,1,3,4,2.4,2 Moderately suitable,2.67,2.0
+212,Kism Thani Damietta (District 2),ثالث,0.024215236419634894,0,0,Al-Masry Hospital,1740,Damietta Chest Hospital,1715,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+213,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,3,48,Al-Masry Hospital,1768,Damietta Chest Hospital,1551,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.6
+214,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,5,80,Al-Masry Hospital,1862,Damietta Chest Hospital,1348,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.2
+215,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,6,96,Al-Helal Health Insurance Hospital,1980,Damietta Chest Hospital,1164,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.4
+216,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,310,4960,Al-Helal Health Insurance Hospital,1872,Damietta Chest Hospital,1008,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.8
+217,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,618,9888,Al-Helal Health Insurance Hospital,1791,Damietta Chest Hospital,895,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.4
+218,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,317,5072,Al-Helal Health Insurance Hospital,1744,Damietta Chest Hospital,844,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.4
+219,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,597,9552,Al-Helal Health Insurance Hospital,1731,Damietta Chest Hospital,865,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.4
+220,Kism Awal Damietta (District 1),ثان,0.06249999999999255,1120,17920,Al-Helal Health Insurance Hospital,1755,Damietta Chest Hospital,954,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.4
+221,Kism Awal Damietta (District 1),ثان,0.06249999999999255,88,1408,Al-Salam Hospital,1724,Damietta Chest Hospital,1094,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.2
+222,Kism Awal Damietta (District 1),ثان,0.031939563840065154,0,0,Al-Salam Hospital,1730,Damietta Chest Hospital,1238,250 - 500 m,0,4,3,0.0,4 Unsuitable,0.0,0.0
+223,Kism Thani Damietta (District 2),ثالث,0.022700347807854415,3,132,Al-Masry Hospital,1949,Damietta Chest Hospital,1829,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.4
+224,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,0,0,Al-Masry Hospital,2007,Damietta Chest Hospital,1700,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+225,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,12,192,Al-Masry Hospital,2090,Damietta Chest Hospital,1517,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.4
+226,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,11,176,Al-Masry Hospital,2198,Damietta Chest Hospital,1356,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.2
+227,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,89,1424,Al-Helal Health Insurance Hospital,2105,Damietta Chest Hospital,1224,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.2
+228,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,114,1824,Al-Helal Health Insurance Hospital,2034,Damietta Chest Hospital,1134,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.4
+229,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,90,1440,Al-Helal Health Insurance Hospital,1992,Damietta Chest Hospital,1094,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.4
+230,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,477,7632,Al-Helal Health Insurance Hospital,1981,Damietta Chest Hospital,1110,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.8
+231,Kism Awal Damietta (District 1),ثان,0.06249999999999255,882,14112,Al-Helal Health Insurance Hospital,2002,Damietta Chest Hospital,1181,250 - 500 m,2,4,3,3.0,1 Highly suitable,3.0,2.6
+232,Kism Awal Damietta (District 1),ثان,0.06249999999999255,60,960,Al-Salam Hospital,1972,Damietta Chest Hospital,1296,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.0
+233,Kism Awal Damietta (District 1),ثان,0.04234019444973394,1,24,Al-Salam Hospital,1956,Damietta Chest Hospital,1417,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.0
+234,Kism Thani Damietta (District 2),ثالث,0.030675064909674227,5,163,Al-Masry Hospital,2227,Damietta Chest Hospital,2024,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.4
+235,Kism Thani Damietta (District 2),ثالث,0.05842351839888096,4,68,Al-Masry Hospital,2242,Damietta Chest Hospital,1862,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.4
+236,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,16,256,Al-Masry Hospital,2322,Damietta Chest Hospital,1706,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.4
+237,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1,16,Al-Masry Hospital,2421,Damietta Chest Hospital,1564,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.4
+238,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1,16,Al-Helal Health Insurance Hospital,2342,Damietta Chest Hospital,1452,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.2
+239,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1,16,Al-Helal Health Insurance Hospital,2278,Damietta Chest Hospital,1376,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.2
+240,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,110,1760,Al-Helal Health Insurance Hospital,2241,Damietta Chest Hospital,1344,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.4
+241,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,471,7536,Al-Helal Health Insurance Hospital,2231,Damietta Chest Hospital,1357,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,2.8
+242,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,1427,22832,Al-Helal Health Insurance Hospital,2249,Damietta Chest Hospital,1415,250 - 500 m,3,4,3,3.4,1 Highly suitable,3.33,3.0
+243,Kism Awal Damietta (District 1),ثان,0.06088287572996318,542,8902,Al-Salam Hospital,2220,Damietta Chest Hospital,1510,500 - 1000 m,2,4,2,2.8,2 Moderately suitable,2.67,2.8
+244,Kism Thani Damietta (District 2),ثالث,0.04077283817234635,0,0,Al-Masry Hospital,2530,Damietta Chest Hospital,1869,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+245,Kism Thani Damietta (District 2),ثالث,0.05734135627949238,0,0,Al-Masry Hospital,2642,Damietta Chest Hospital,1773,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+246,Kism Thani Damietta (District 2),ثالث,0.061879984464347365,0,0,Al-Helal Health Insurance Hospital,2580,Damietta Chest Hospital,1684,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+247,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,0,0,Al-Helal Health Insurance Hospital,2524,Damietta Chest Hospital,1621,250 - 500 m,0,4,3,0.0,4 Unsuitable,0.0,0.0
+248,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,105,1680,Al-Helal Health Insurance Hospital,2490,Damietta Chest Hospital,1594,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8
+249,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,405,6480,Al-Helal Health Insurance Hospital,2481,Damietta Chest Hospital,1605,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,3.2
+250,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,387,6192,Al-Helal Health Insurance Hospital,2498,Damietta Chest Hospital,1654,250 - 500 m,2,4,3,3.0,1 Highly suitable,3.0,3.0
+251,Kism Awal Damietta (District 1),ثان,0.0576528311445713,716,12419,Al-Salam Hospital,2468,Damietta Chest Hospital,1733,500 - 1000 m,2,4,2,2.8,2 Moderately suitable,2.67,2.8
+252,Kism Awal Damietta (District 1),ثان,0.04736115509539843,0,0,Al-Salam Hospital,2457,Damietta Chest Hospital,1849,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+253,Kism Awal Damietta (District 1),ثان,0.022546682044519113,0,0,Al-Salam Hospital,2505,Damietta Chest Hospital,1981,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+254,Kism Thani Damietta (District 2),ثالث,0.017421379533745347,0,0,Al-Helal Health Insurance Hospital,2740,Damietta Chest Hospital,1840,500 - 1000 m,0,4,2,0.0,4 Unsuitable,0.0,0.0
+255,Kism Thani Damietta (District 2),ثالث,0.05537557174414396,4,72,Al-Helal Health Insurance Hospital,2757,Damietta Chest Hospital,1855,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.6
+256,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,60,960,Al-Helal Health Insurance Hospital,2739,Damietta Chest Hospital,1843,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8
+257,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,81,1296,Al-Helal Health Insurance Hospital,2731,Damietta Chest Hospital,1853,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8
+258,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,67,1072,Al-Helal Health Insurance Hospital,2746,Damietta Chest Hospital,1896,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8
+259,Kism Awal Damietta (District 1),ثان,0.04816885968701541,261,5418,Al-Salam Hospital,2714,Damietta Chest Hospital,1956,250 - 500 m,2,4,3,3.0,1 Highly suitable,3.0,3.0
+260,,,0.02345594608438015,9,384,Al-Helal Health Insurance Hospital,3008,Damietta Chest Hospital,2107,,1,4,1,2.2,2 Moderately suitable,2.0,2.2
+261,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,189,3024,Al-Helal Health Insurance Hospital,2988,Damietta Chest Hospital,2093,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.6
+262,Kism Thani Damietta (District 2),ثالث,0.06249999999999255,150,2400,Al-Helal Health Insurance Hospital,2981,Damietta Chest Hospital,2102,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8
+263,Kism Thani Damietta (District 2),ثالث,0.055920402280069885,71,1270,Al-Helal Health Insurance Hospital,2983,Damietta Chest Hospital,2127,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8
+264,Kism Awal Damietta (District 1),ثان,0.024542648364782333,29,1182,Al-Salam Hospital,2926,Damietta Chest Hospital,2148,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.6
+265,Kism Thani Damietta (District 2),ثالث,0.0270397229626365,21,777,Al-Helal Health Insurance Hospital,3211,Damietta Chest Hospital,2310,500 - 1000 m,1,4,2,2.4,2 Moderately suitable,2.33,2.4
+266,Kism Thani Damietta (District 2),ثالث,0.059954434959352015,138,2302,Al-Helal Health Insurance Hospital,3233,Damietta Chest Hospital,2339,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.6
+267,Kism Thani Damietta (District 2),ثالث,0.05788307691814378,233,4025,Al-Helal Health Insurance Hospital,3224,Damietta Chest Hospital,2343,0 - 250 m,2,4,4,3.2,1 Highly suitable,3.33,3.2
+268,Kism Thani Damietta (District 2),ثالث,0.008579901288866997,23,2681,Al-Helal Health Insurance Hospital,3161,Damietta Chest Hospital,2294,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8
+269,Kism Thani Damietta (District 2),ثالث,0.007390324966050684,7,947,Al-Helal Health Insurance Hospital,3390,Damietta Chest Hospital,2499,250 - 500 m,1,4,3,2.6,2 Moderately suitable,2.67,2.6
+270,Kism Thani Damietta (District 2),ثالث,0.01443786524182558,11,762,Al-Helal Health Insurance Hospital,3407,Damietta Chest Hospital,2523,0 - 250 m,1,4,4,2.8,2 Moderately suitable,3.0,2.8

@@ -1,0 +1,353 @@
+{
+  "districts": [
+    {
+      "name": "Kism Awal Damietta (District 1)",
+      "area_km2": 5.02,
+      "pop": 192232,
+      "density": 38293
+    },
+    {
+      "name": "Kism Thani Damietta (District 2)",
+      "area_km2": 9.89,
+      "pop": 333712,
+      "density": 33742
+    }
+  ],
+  "pop_raster_sum_check": 525944,
+  "pop_total": 525944,
+  "capmas": {
+    "source": "CAPMAS 2017 census and 2023 estimate, compiled by citypopulation.de",
+    "Kism Awal Damietta (District 1)": {
+      "2017": 109275,
+      "2023": 121433
+    },
+    "Kism Thani Damietta (District 2)": {
+      "2017": 172218,
+      "2023": 191430
+    }
+  },
+  "hospitals_total": 18,
+  "hospitals_inside": 14,
+  "hospitals_per_district": {
+    "Kism Awal Damietta (District 1)": 6,
+    "Kism Thani Damietta (District 2)": 8
+  },
+  "nearest_neighbour": {
+    "OBSERVED_MD": 303.8925258792946,
+    "EXPECTED_MD": 325.97154498211404,
+    "NN_INDEX": 0.9322670354431369,
+    "Z_SCORE": -0.4848361401176235
+  },
+  "service_zones": [
+    {
+      "zone": "0 - 1 km",
+      "area_km2": 11.57,
+      "pop": 509098
+    },
+    {
+      "zone": "1 - 2 km",
+      "area_km2": 2.9,
+      "pop": 16000
+    },
+    {
+      "zone": "2 - 3 km",
+      "area_km2": 0.45,
+      "pop": 846
+    }
+  ],
+  "outside_1km": {
+    "area_km2": 3.35,
+    "pop": 16846
+  },
+  "outside_1km_general": {
+    "area_km2": 4.97,
+    "pop": 78242
+  },
+  "hospitals_general": 10,
+  "density_breaks": [
+    3900,
+    19100,
+    37600
+  ],
+  "top_score": 3.6,
+  "priority_cells": [
+    {
+      "cell_id": 155,
+      "district_en": "Kism Thani Damietta (District 2)",
+      "sheyakha_name": "ثالث",
+      "population": 9200,
+      "density_km2": 147200,
+      "nearest_general": "Al-Helal Health Insurance Hospital",
+      "dist_general_m": 1075,
+      "road_name": "شارع الشهداء",
+      "road_dist": 16.20323546819372,
+      "s_pop": 4,
+      "s_hosp": 3,
+      "s_road": 4,
+      "score": 3.6,
+      "centre_xy": [
+        387480,
+        3477234
+      ]
+    },
+    {
+      "cell_id": 170,
+      "district_en": "Kism Thani Damietta (District 2)",
+      "sheyakha_name": "ثالث",
+      "population": 8654,
+      "density_km2": 138464,
+      "nearest_general": "Al-Helal Health Insurance Hospital",
+      "dist_general_m": 1208,
+      "road_name": "شارع الشهابيه",
+      "road_dist": 131.93690112819985,
+      "s_pop": 4,
+      "s_hosp": 3,
+      "s_road": 4,
+      "score": 3.6,
+      "centre_xy": [
+        387730,
+        3477234
+      ]
+    },
+    {
+      "cell_id": 171,
+      "district_en": "Kism Thani Damietta (District 2)",
+      "sheyakha_name": "ثالث",
+      "population": 10835,
+      "density_km2": 173360,
+      "nearest_general": "Al-Helal Health Insurance Hospital",
+      "dist_general_m": 1020,
+      "road_name": "شارع ابو المعاطى",
+      "road_dist": 68.24892886900334,
+      "s_pop": 4,
+      "s_hosp": 3,
+      "s_road": 4,
+      "score": 3.6,
+      "centre_xy": [
+        387730,
+        3476984
+      ]
+    },
+    {
+      "cell_id": 184,
+      "district_en": "Kism Thani Damietta (District 2)",
+      "sheyakha_name": "ثالث",
+      "population": 3440,
+      "density_km2": 55040,
+      "nearest_general": "Al-Helal Health Insurance Hospital",
+      "dist_general_m": 1374,
+      "road_name": "شارع المحور",
+      "road_dist": 28.827320782275056,
+      "s_pop": 4,
+      "s_hosp": 3,
+      "s_road": 4,
+      "score": 3.6,
+      "centre_xy": [
+        387980,
+        3477234
+      ]
+    },
+    {
+      "cell_id": 185,
+      "district_en": "Kism Thani Damietta (District 2)",
+      "sheyakha_name": "ثالث",
+      "population": 6636,
+      "density_km2": 106176,
+      "nearest_general": "Al-Helal Health Insurance Hospital",
+      "dist_general_m": 1212,
+      "road_name": "شارع الشهابيه",
+      "road_dist": 20.367673170510916,
+      "s_pop": 4,
+      "s_hosp": 3,
+      "s_road": 4,
+      "score": 3.6,
+      "centre_xy": [
+        387980,
+        3476984
+      ]
+    },
+    {
+      "cell_id": 186,
+      "district_en": "Kism Thani Damietta (District 2)",
+      "sheyakha_name": "ثالث",
+      "population": 7467,
+      "density_km2": 119472,
+      "nearest_general": "Al-Helal Health Insurance Hospital",
+      "dist_general_m": 1084,
+      "road_name": "شارع الشهابيه",
+      "road_dist": 10.212194479300898,
+      "s_pop": 4,
+      "s_hosp": 3,
+      "s_road": 4,
+      "score": 3.6,
+      "centre_xy": [
+        387980,
+        3476734
+      ]
+    },
+    {
+      "cell_id": 195,
+      "district_en": "Kism Thani Damietta (District 2)",
+      "sheyakha_name": "ثالث",
+      "population": 1415,
+      "density_km2": 22640,
+      "nearest_general": "Al-Helal Health Insurance Hospital",
+      "dist_general_m": 1562,
+      "road_name": null,
+      "road_dist": 178.4804387022552,
+      "s_pop": 3,
+      "s_hosp": 4,
+      "s_road": 4,
+      "score": 3.6,
+      "centre_xy": [
+        388230,
+        3477234
+      ]
+    }
+  ],
+  "grid_cells": 270,
+  "grid_pop_total": 526327,
+  "max_dist_any_m": 2523,
+  "max_dist_general_m": 3407,
+  "classes": {
+    "2 Moderately suitable": {
+      "cells": 186,
+      "area_km2": 10.25,
+      "pop": 240013
+    },
+    "1 Highly suitable": {
+      "cells": 61,
+      "area_km2": 3.59,
+      "pop": 285675
+    },
+    "4 Unsuitable": {
+      "cells": 13,
+      "area_km2": 0.5,
+      "pop": 0
+    },
+    "3 Less suitable": {
+      "cells": 10,
+      "area_km2": 0.51,
+      "pop": 639
+    }
+  },
+  "score_counts": {
+    "s_pop": {
+      "1": 64,
+      "2": 65,
+      "3": 63,
+      "4": 65
+    },
+    "s_hosp": {
+      "1": 74,
+      "2": 103,
+      "3": 24,
+      "4": 56
+    },
+    "s_road": {
+      "1": 2,
+      "2": 12,
+      "3": 36,
+      "4": 207
+    }
+  },
+  "pop_by_general_dist": {
+    "<=500m": 169509,
+    "500-1000m": 276578,
+    "1000-1500m": 64927,
+    ">1500m": 15313
+  },
+  "equal_weights_high_cells": 132,
+  "both_high_cells": 61,
+  "anyhosp_high_cells": 33,
+  "anyhosp_and_main_high_cells": 33,
+  "candidate_areas": [
+    {
+      "id": "A1",
+      "area_km2": 3.19,
+      "pop": 271802,
+      "centroid": [
+        387872,
+        3476827
+      ]
+    },
+    {
+      "id": "A2",
+      "area_km2": 0.12,
+      "pop": 4813,
+      "centroid": [
+        385278,
+        3475652
+      ]
+    },
+    {
+      "id": "A3",
+      "area_km2": 0.06,
+      "pop": 3201,
+      "centroid": [
+        385980,
+        3475734
+      ]
+    },
+    {
+      "id": "A4",
+      "area_km2": 0.06,
+      "pop": 2505,
+      "centroid": [
+        385480,
+        3477734
+      ]
+    },
+    {
+      "id": "A5",
+      "area_km2": 0.02,
+      "pop": 1523,
+      "centroid": [
+        385307,
+        3476990
+      ]
+    },
+    {
+      "id": "A6",
+      "area_km2": 0.02,
+      "pop": 790,
+      "centroid": [
+        387933,
+        3475304
+      ]
+    },
+    {
+      "id": "A7",
+      "area_km2": 0.02,
+      "pop": 549,
+      "centroid": [
+        388153,
+        3475535
+      ]
+    },
+    {
+      "id": "A8",
+      "area_km2": 0.05,
+      "pop": 261,
+      "centroid": [
+        389722,
+        3475754
+      ]
+    },
+    {
+      "id": "A9",
+      "area_km2": 0.06,
+      "pop": 233,
+      "centroid": [
+        390223,
+        3476242
+      ]
+    }
+  ],
+  "pop_raster_quintiles": [
+    21,
+    124,
+    232,
+    372
+  ]
+}

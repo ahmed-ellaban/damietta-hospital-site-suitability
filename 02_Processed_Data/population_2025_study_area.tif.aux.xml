@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>egy_pop_2025_CN_100m_R2025A_v1</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MINIMUM">0</MDI>
+      <MDI key="STATISTICS_MAXIMUM">1742.2298583984</MDI>
+      <MDI key="STATISTICS_MEAN">276.52138974664</MDI>
+      <MDI key="STATISTICS_STDDEV">374.57397576898</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">51.76</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
