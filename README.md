@@ -17,7 +17,7 @@ Hospital_Site_Selection/
 │   ├── osm/                  osm_damietta_extract.gpkg  (OpenStreetMap: points, lines, multipolygons)
 │   ├── overture/             overture_places_damietta.geojson  (Overture Maps places)
 │   ├── worldpop/             egy_pop_2025_CN_100m_damietta_extract.tif  (WorldPop 2025, 100 m)
-│   └── gadm/                 gadm41_EGY.gpkg  (GADM 4.1 boundaries; download it yourself, see below)
+│   └── gadm/                 gadm41_EGY.gpkg  (GADM 4.1 boundaries; keep private, see below)
 ├── 02_Processed_Data/
 │   ├── damietta_analysis.gpkg            all processed and result layers (EPSG:32636)
 │   ├── population_2025_study_area.tif    WorldPop clipped to the study area
@@ -37,11 +37,10 @@ Hospital_Site_Selection/
 1. Install QGIS 3.44 LTR (or newer) from https://qgis.org.
 2. Keep the folder structure exactly as it is. The project uses **relative paths**, so the whole
    `Hospital_Site_Selection` folder can be copied or moved (USB stick, another PC) as long as the folders stay together.
-3. **Download the GADM file** (it is not in the GitHub repository because the GADM licence does not allow
-   redistribution): get https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_EGY.gpkg (about 6 MB, also linked on
-   https://gadm.org/download_country.html, Egypt, GeoPackage) and save it as `01_Raw_Data/gadm/gadm41_EGY.gpkg`.
-   It is only used for the Egypt inset in Map 1 and for the boundary comparison in Map 7. Without it QGIS shows a
-   'Handle Unavailable Layers' window: you can click **Keep Unavailable Layers** and everything else still works.
+3. The GADM file `01_Raw_Data/gadm/gadm41_EGY.gpkg` is included because this repository is **private** and only
+   shared with the project team. The GADM licence does not allow redistribution, so do not make the repository public
+   or share that file outside the team. It is only used for the Egypt inset in Map 1 and the boundary comparison in Map 7.
+   If it is ever missing, download https://geodata.ucdavis.edu/gadm/gadm4.1/gpkg/gadm41_EGY.gpkg and save it there.
 4. Double-click `03_QGIS_Project/Damietta_Hospital_Site_Suitability.qgz`.
 5. The maps are under **Project ▸ Layout Manager**. The OpenStreetMap basemap needs an internet connection; all other layers work offline.
 
@@ -56,7 +55,7 @@ edit the footer label in each layout, then export again (**Layout ▸ Export as 
 | Hospitals | Overture Maps Foundation, places theme, https://overturemaps.org | release 2026-11-18 | CDLA-Permissive-2.0 | existing hospitals (cleaned: 71 records → 18 hospitals) |
 | Population 2025 | WorldPop R2025A constrained 100 m, DOI 10.5258/SOTON/WP00839, https://hub.worldpop.org | 2025 estimate | CC BY 4.0 | population density (relative only) |
 | Census population | CAPMAS 2017 census and 2023 estimate, via https://citypopulation.de/en/egypt/admin/ | 2017 / 2023 | – | checking WorldPop totals |
-| Administrative boundaries | GADM 4.1, https://gadm.org | 4.1 | GADM licence (non-commercial, no redistribution): **not included in the repository** | Egypt inset map; comparison only (rejected, too simplified) |
+| Administrative boundaries | GADM 4.1, https://gadm.org | 4.1 | GADM licence (non-commercial, no redistribution): included only because this repository is private | Egypt inset map; comparison only (rejected, too simplified) |
 | Basemap | OpenStreetMap standard tiles | live | ODbL | display only |
 
 Coordinate reference system for all analysis: **WGS 84 / UTM zone 36N (EPSG:32636)**, units in metres.
@@ -92,5 +91,5 @@ is reported. All distances are straight-line (Euclidean), not road-network trave
 ## Licences
 
 The data in this repository keep their original licences: OpenStreetMap data © OpenStreetMap contributors (ODbL 1.0),
-Overture Maps places (CDLA-Permissive-2.0), WorldPop (CC BY 4.0). GADM data are not redistributed here; download them
-from gadm.org as described above. The maps in `04_Maps` and the reports were made with these data for an academic project.
+Overture Maps places (CDLA-Permissive-2.0), WorldPop (CC BY 4.0). GADM data (non-commercial use, no redistribution) are
+included only for the project team in this private repository. The maps in `04_Maps` and the reports were made with these data for an academic project.

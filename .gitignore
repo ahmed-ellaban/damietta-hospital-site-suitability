@@ -1,6 +1,3 @@
-# GADM data may not be redistributed: download it yourself (see README)
-01_Raw_Data/gadm/*.gpkg
-
 # QGIS / Office / OS temporary files
 *.qgz~
 *.qgs~
