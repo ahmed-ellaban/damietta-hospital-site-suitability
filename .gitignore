@@ -7,3 +7,6 @@ Thumbs.db
 desktop.ini
 .DS_Store
 __pycache__/
+*.gpkg-wal
+*.gpkg-shm
+*.qgs.qgd
